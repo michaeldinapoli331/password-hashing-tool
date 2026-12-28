@@ -91,5 +91,3 @@ After it was built, I read through all the project files, registered my own test
 - **Weak passwords:** passwords under 12 characters, containing the username, or on the common-password list are rejected. The last two ignore case.
 - **72-byte limit:** exactly 72 bytes is accepted and 73 bytes is rejected.
 - **Users and errors:** duplicate usernames and empty input are rejected, an unknown username gives the same error as a wrong password, and malformed hashes and database errors fail cleanly without a stack trace.
-
-I did not change the generated code.
