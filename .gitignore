@@ -1,0 +1,18 @@
+# Virtual environments
+.venv/
+venv/
+
+# Databases (contain usernames and password hashes)
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secrets
+.env
+.env.*
